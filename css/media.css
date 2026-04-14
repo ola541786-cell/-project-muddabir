@@ -1,0 +1,110 @@
+
+ @media screen and ( min-width : 768px){
+     .sidebar{
+        display: block;
+     }
+     .sidebar span ,.sidebar h1 , .sidebar h4 ,.sidebar p{
+        display: none;
+     }
+     .sidebar ul li{
+        display: flex;
+        justify-content: center;
+     }
+     .left__side{
+        grid-template-columns: repeat(2 ,1fr);
+        gap: 20px;
+    }
+    .main_title{
+        grid-column: 1 / span 2;
+        grid-row: 1;
+    }
+    .account__box{
+        grid-template-columns: repeat(3,1fr);
+        grid-column: 1 / span 2;
+        grid-row: 2;
+    }
+     .activity{
+        grid-column: 1;
+        grid-row: 3;
+     }
+     .section_income{
+        grid-column: 2;
+        grid-row: 3;
+     }
+     .table{
+        grid-column: 1 / span 2;
+        grid-row: 4;
+     }
+     .month_bill{
+        grid-column: 1;
+        grid-row: 5;
+     }
+     .section_summary{
+        grid-column:2 ;
+        grid-row: 5;
+     }
+     .section_budget{
+        grid-column:1 ;
+        grid-row: 6;
+     }
+     .section_payment{
+        grid-column:2 ;
+        grid-row: 6;
+     }
+    
+ }
+ /* ////////////////////////////// */
+ @media screen and ( min-width : 1280px){
+     .sidebar span ,.sidebar h1 , .sidebar h4 ,.sidebar p{
+        display: block;
+     }
+     .sidebar{
+        width: 200px;
+     }
+      .sidebar ul li{
+        justify-content: flex-start;
+     }
+    .left__side{
+        grid-template-columns: repeat(3 ,1fr);
+        gap: 20px;
+    }
+    .main_title{
+        grid-column: 1 / span 3;
+        grid-row: 1;
+    }
+    .account__box{
+        grid-column: 1 / span 3;
+        grid-row: 2;
+    }
+     .activity{
+        grid-column: 1;
+        grid-row: 3;
+     }
+     .month_bill{
+        grid-column: 1;
+        grid-row: 4;
+     }
+     .table{
+        grid-column: 2/4;
+        grid-row: 3/5;
+     }
+    .section_budget{
+        grid-column:1 ;
+        grid-row: 5 /7;
+     }
+     .section_income{
+        grid-column: 2;
+        grid-row: 5;
+     }
+     .section_payment{
+        grid-column: 3;
+        grid-row: 5/7;
+     }
+     .section_summary{
+        grid-column:2 ;
+        grid-row: 6;
+     }
+
+
+ }
+ 
